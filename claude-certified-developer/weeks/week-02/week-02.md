@@ -9,7 +9,7 @@
     - [x] [Getting an API key](https://anthropic.skilljar.com/claude-with-the-anthropic-api/296766). Done in week 1, so skim
     - [x] [Making a request](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287725)
     - [x] [Multi-Turn conversations](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287735)
-    - [ ] [Chat exercise](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287727)
+    - [x] [Chat exercise](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287727)
     - [ ] [System prompts](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287733)
     - [ ] [System prompts exercise](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287724)
     - [ ] [Temperature](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287728). Concept only: on API version `2026-10-21` (SDK 1.x) a request that sends `temperature` returns a 400. See [sampling parameters are removed](https://platform.claude.com/docs/en/api/migration-2026-10-21#sampling-parameters)
