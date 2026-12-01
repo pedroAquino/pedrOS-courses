@@ -10,8 +10,8 @@
     - [x] [Making a request](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287725)
     - [x] [Multi-Turn conversations](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287735)
     - [x] [Chat exercise](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287727)
-    - [ ] [System prompts](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287733)
-    - [ ] [System prompts exercise](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287724)
+    - [x] [System prompts](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287733)
+    - [x] [System prompts exercise](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287724)
     - [ ] [Temperature](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287728). Concept only: on API version `2026-10-21` (SDK 1.x) a request that sends `temperature` returns a 400. See [sampling parameters are removed](https://platform.claude.com/docs/en/api/migration-2026-10-21#sampling-parameters)
     - [ ] [Response streaming](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287734)
     - [ ] [Structured data](https://anthropic.skilljar.com/claude-with-the-anthropic-api/287732). It teaches assistant prefill plus stop sequences. Prefill returns a 400 on Claude 4.6 and later, so see [migrating away from prefilled responses](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#migrating-away-from-prefilled-responses). Stop sequences still work
