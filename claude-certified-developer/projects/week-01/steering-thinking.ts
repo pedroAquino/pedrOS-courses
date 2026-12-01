@@ -80,7 +80,7 @@ run("max", PROMPT_COMPLEX);
 // RESULTS
 
 /**
- * pedroaquino@fedora:~/Projects/pedrOS-knowledge-base/claude-certified-developer/projects$ npm start week-01/steering-thinking.ts 
+ * $ npm start week-01/steering-thinking.ts
 
 > start
 > tsx --env-file-if-exists=.env week-01/steering-thinking.ts

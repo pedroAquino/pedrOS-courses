@@ -1,4 +1,4 @@
-# pedrOS knowledge base
+# pedrOS-courses
 
 Pedro's personal knowledge base. It's plain Markdown notes, one folder per topic.
 

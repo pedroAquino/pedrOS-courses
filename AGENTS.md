@@ -1,6 +1,6 @@
-# pedrOS knowledge base
+# pedrOS-courses
 
-Pedro's personal knowledge base: Markdown notes, one folder per topic. There's no build and no tests. The repo lives at https://github.com/pedroAquino/pedrOS-knowledge-base. Each topic folder's `README.md` is its entry point, so read that first.
+Pedro's personal knowledge base: Markdown notes, one folder per topic. There's no build and no tests. The repo lives at https://github.com/pedroAquino/pedrOS-courses (checked 2026-12-01). Each topic folder's `README.md` is its entry point, so read that first.
 
 ## Topics
 
